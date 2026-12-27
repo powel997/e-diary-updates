@@ -1,0 +1,7 @@
+{
+  "versionCode": 54,
+  "versionName": "3.9.1",
+  "sha256": "525f555debad44af6239ccc479338b36474d6dac63e2fd68484e68f98156ba0d",
+  "ru": "Добавлены чёрная тема для AMOLED, настройки анимации перелистывания недель и вибрации кнопок.",
+  "en": "Added a true black AMOLED theme and settings for week transition animations and button vibration."
+}
