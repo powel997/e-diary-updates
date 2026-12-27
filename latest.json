@@ -1,7 +1,7 @@
 {
-  "versionName": "3.9.2",
-  "versionCode": 55,
-  "en": "The update address is built in. Tap Check for updates to see the new version, release notes and the Update button.",
-  "sha256": "942a2f343549771848d812d2d53a809f408704842e3e9dec078a4306b499615c",
-  "ru": "Адрес обновлений встроен в дневник. Нажмите «Проверить обновление», чтобы увидеть новую версию, список изменений и кнопку «Обновить»."
+  "versionCode": 56,
+  "en": "Settings now include an About the app section with a gray Check for updates button, version and developer information.",
+  "versionName": "3.9.3",
+  "sha256": "ec148d11f763e1b4212a09b263b3665e14cceaadb7c8814e29dd65b6abfe5a92",
+  "ru": "В настройках появился раздел «О приложении». Под кнопкой «Проверить обновления» указаны версия и разработчик. Кнопка стала серой."
 }
