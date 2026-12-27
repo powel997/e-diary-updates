@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "en": "Settings now include an About the app section with a gray Check for updates button, version and developer information.",
-  "versionName": "3.9.3",
-  "sha256": "ec148d11f763e1b4212a09b263b3665e14cceaadb7c8814e29dd65b6abfe5a92",
-  "ru": "В настройках появился раздел «О приложении». Под кнопкой «Проверить обновления» указаны версия и разработчик. Кнопка стала серой."
+  "sha256": "8de853497ae58131005d5d625dab8cd6799a27171407c81c3f8718a169e1fd1f",
+  "ru": "Исправлена тактильная отдача. Если WebView отклоняет запрос, дневник запускает короткую вибрацию через Android.",
+  "en": "Fixed haptic feedback. If WebView declines the request, the diary triggers a short vibration through Android.",
+  "versionCode": 57,
+  "versionName": "3.9.4"
 }
