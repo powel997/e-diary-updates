@@ -1,7 +1,7 @@
 {
-  "versionName": "4.0.1",
-  "versionCode": 60,
-  "ru": "Исправлены лишние числовые строки в итогах и расчёт среднего балла. Уточнена загрузка недель Schools.by на каникулах. Замена оценки больше не считается добавлением новой. Кнопка «Сменить год» перенесена перед виджетами, повторяющиеся подписи года убраны.",
-  "sha256": "999131a9977ce3aafef036237f52c875999bceedda2476d19bef11f7613aee86",
-  "en": "Fixed numeric rows in final grades and the resulting incorrect averages. Fixed Schools.by week selection during holidays. Replaced grades no longer trigger new-grade alerts. Moved Change year above Widgets and removed repeated year labels."
+  "ru": "В настройках появился раздел «Смена года». Для каждого учебного года можно выбрать от 1 до 7 дней в неделю и от 1 до 12 уроков в день. Календарь, звонки, импорт Schools.by и виджеты учитывают эти настройки. При уменьшении расписания скрытые строки сохраняются.",
+  "versionName": "4.1.0",
+  "sha256": "fd91044743c384aae96300151413d1d36200b33cfb7f0dbad388f0f9fd699249",
+  "en": "The School year section in Settings lets you choose 1–7 school days per week and 1–12 lessons per day for each year. The calendar, bells, Schools.by import and widgets follow these settings. Reducing the timetable hides extra rows and keeps their contents.",
+  "versionCode": 61
 }
