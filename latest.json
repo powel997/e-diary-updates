@@ -1,7 +1,7 @@
 {
-  "ru": "С 1 сентября дневник автоматически открывает новый учебный год. В настройках можно выбрать архив для чтения и заранее задать класс, расписание, звонки и даты четвертей. Уроки из Schools.by сохраняются по дням. Ручные итоги на Google Диске разделены по годам.",
-  "en": "The diary switches school years automatically on September 1. In Settings, browse previous years in read-only mode or prepare the next class, timetable, bells and quarter dates. Lessons from Schools.by are saved by date. Manual final grades sync separately for each year on Google Drive.",
-  "versionCode": 59,
-  "sha256": "6ab74bea007828f012e476a9dd341e844c88bccb6a88cd31a827a69ab0652b0d",
-  "versionName": "4.0.0"
+  "versionName": "4.0.1",
+  "versionCode": 60,
+  "ru": "Исправлены лишние числовые строки в итогах и расчёт среднего балла. Уточнена загрузка недель Schools.by на каникулах. Замена оценки больше не считается добавлением новой. Кнопка «Сменить год» перенесена перед виджетами, повторяющиеся подписи года убраны.",
+  "sha256": "999131a9977ce3aafef036237f52c875999bceedda2476d19bef11f7613aee86",
+  "en": "Fixed numeric rows in final grades and the resulting incorrect averages. Fixed Schools.by week selection during holidays. Replaced grades no longer trigger new-grade alerts. Moved Change year above Widgets and removed repeated year labels."
 }
