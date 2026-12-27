@@ -1,7 +1,7 @@
 {
-  "sha256": "8de853497ae58131005d5d625dab8cd6799a27171407c81c3f8718a169e1fd1f",
-  "ru": "Исправлена тактильная отдача. Если WebView отклоняет запрос, дневник запускает короткую вибрацию через Android.",
-  "en": "Fixed haptic feedback. If WebView declines the request, the diary triggers a short vibration through Android.",
-  "versionCode": 57,
-  "versionName": "3.9.4"
+  "ru": "Удалены тактильная отдача, переключатель вибрации и разрешение на вибрацию.",
+  "en": "Removed haptic feedback, the vibration toggle and the vibration permission.",
+  "versionCode": 58,
+  "sha256": "4bb088e8c80e444e65c581de2a38478527b6ad741725dacb62eb4fccc6f9586e",
+  "versionName": "3.9.5"
 }
