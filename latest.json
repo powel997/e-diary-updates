@@ -1,7 +1,7 @@
 {
-  "ru": "Удалены тактильная отдача, переключатель вибрации и разрешение на вибрацию.",
-  "en": "Removed haptic feedback, the vibration toggle and the vibration permission.",
-  "versionCode": 58,
-  "sha256": "4bb088e8c80e444e65c581de2a38478527b6ad741725dacb62eb4fccc6f9586e",
-  "versionName": "3.9.5"
+  "ru": "С 1 сентября дневник автоматически открывает новый учебный год. В настройках можно выбрать архив для чтения и заранее задать класс, расписание, звонки и даты четвертей. Уроки из Schools.by сохраняются по дням. Ручные итоги на Google Диске разделены по годам.",
+  "en": "The diary switches school years automatically on September 1. In Settings, browse previous years in read-only mode or prepare the next class, timetable, bells and quarter dates. Lessons from Schools.by are saved by date. Manual final grades sync separately for each year on Google Drive.",
+  "versionCode": 59,
+  "sha256": "6ab74bea007828f012e476a9dd341e844c88bccb6a88cd31a827a69ab0652b0d",
+  "versionName": "4.0.0"
 }
