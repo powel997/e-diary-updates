@@ -1,7 +1,7 @@
 {
-    "ru":  "Мастер первого запуска из восьми шагов: системная тема и язык, разрешения, обе синхронизации, заполнение расписания и добавление виджетов. Пробный мастер в консоли разработчика, чистый старт без оценок и подписанные предпросмотры виджетов.",
-    "sha256":  "2db10511c0f1489a218b6c4243c1005a5b105049c097bb37685c35130c43fa80",
-    "versionCode":  62,
-    "versionName":  "4.2.0",
-    "en":  "Eight-step first-run wizard: system theme and language, permissions, both sync services, timetable setup and widgets. Trial wizard in the developer console, a clean start without grades, and labeled widget previews."
+  "versionName": "4.2.1",
+  "versionCode": 63,
+  "sha256": "8a6478e30c2aec3ffc7f2768adf1637da28c96da0bb9b5943445508da89a15b2",
+  "ru": "Виджеты автоматически используют язык и тему приложения, включая AMOLED. Отдельные настройки оформления виджетов удалены.",
+  "en": "Widgets automatically follow the app language and theme, including AMOLED. Separate widget appearance controls have been removed."
 }
